@@ -16,7 +16,7 @@ function LangToggle({ lang, setLang, className = '' }: { lang: Lang; setLang: (l
           type="button"
           onClick={() => setLang(code)}
           aria-pressed={lang === code}
-          className="px-2 py-1 rounded-md transition-colors"
+          className="px-2.5 py-2 lg:px-2 lg:py-1 rounded-md transition-colors"
           style={lang === code ? { backgroundColor: '#0E2A63', color: 'white' } : { color: '#9ca3af' }}
         >
           {code.toUpperCase()}
@@ -44,21 +44,21 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
-        <Link href="/" className="flex items-center gap-2">
+        <Link href="/" className="flex items-center gap-2 min-w-0 shrink-0">
           <Image
             src="/logo.jpg"
             alt="Logo Abidjan Digital.ia"
             width={44}
             height={44}
-            className="rounded-lg object-contain"
+            className="rounded-lg object-contain shrink-0"
           />
-          <span className="font-bold text-lg hidden sm:block" style={{ color: '#0E2A63' }}>
+          <span className="hidden min-[375px]:block font-bold text-base sm:text-lg whitespace-nowrap" style={{ color: '#0E2A63' }}>
             Abidjan Digital.ia
           </span>
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden lg:flex items-center gap-4 xl:gap-6">
+        <nav className="hidden lg:flex items-center gap-4">
           {navLinks.map(({ href, label }) => (
             <Link
               key={href}
@@ -71,7 +71,7 @@ export default function Header() {
           <LangToggle lang={lang} setLang={setLang} className="ml-2" />
           <Link
             href="/contact"
-            className="ml-2 whitespace-nowrap px-4 py-2 rounded-lg text-sm font-semibold text-white transition-colors"
+            className="ml-2 hidden xl:inline-block whitespace-nowrap px-4 py-2 rounded-lg text-sm font-semibold text-white transition-colors"
             style={{ backgroundColor: '#F4791F' }}
             onMouseEnter={e => (e.currentTarget.style.backgroundColor = '#d6680f')}
             onMouseLeave={e => (e.currentTarget.style.backgroundColor = '#F4791F')}

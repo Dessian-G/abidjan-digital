@@ -10,9 +10,10 @@ export default function Footer() {
 
   return (
     <footer className="text-white pt-10 sm:pt-12 pb-6" style={{ backgroundColor: '#0E2A63' }}>
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
+      {/* Téléphone : 2 colonnes (marque et contact en pleine largeur) · tablette : marque au-dessus + 3 colonnes · ordinateur : 4 colonnes */}
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-[1.1fr_1fr_0.8fr_1.3fr] gap-6 sm:gap-8">
         {/* Brand */}
-        <div className="col-span-2 sm:col-span-2 md:col-span-1">
+        <div className="col-span-2 sm:col-span-3 lg:col-span-1">
           <div className="flex items-center gap-3 mb-4">
             <Image
               src="/logo.jpg"
@@ -59,14 +60,14 @@ export default function Footer() {
         </div>
 
         {/* Contact */}
-        <div>
+        <div className="col-span-2 sm:col-span-1">
           <h4 className="font-semibold mb-3 text-sm uppercase tracking-wide text-orange-400">
             {t.footer.contactHeading}
           </h4>
           <ul className="space-y-3 text-sm text-blue-200">
             <li className="flex items-start gap-2">
               <Mail size={15} className="mt-0.5 shrink-0 text-green-400" />
-              <a href="mailto:abidjandigital.ia@gmail.com" className="hover:text-white transition-colors break-all">
+              <a href="mailto:abidjandigital.ia@gmail.com" className="hover:text-white transition-colors [overflow-wrap:anywhere]">
                 abidjandigital.ia@gmail.com
               </a>
             </li>

@@ -37,7 +37,7 @@ function PromptBox({ text, label, copy, copied }: { text: string; label: string;
         <button
           type="button"
           onClick={onCopy}
-          className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold text-white bg-white/10 hover:bg-white/20 transition-colors"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-semibold text-white bg-white/10 hover:bg-white/20 transition-colors"
           aria-live="polite"
         >
           {done ? <Check size={14} /> : <Copy size={14} />} {done ? copied : copy}

@@ -121,7 +121,7 @@ function ProjectCard({ project, viewProjectLabel }: { project: Project; viewProj
             href={project.link}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold transition-colors hover:underline"
+            className="inline-flex items-center gap-1.5 py-1.5 -my-1.5 text-sm font-semibold transition-colors hover:underline"
             style={{ color: '#F4791F' }}
           >
             {viewProjectLabel} <ExternalLink size={14} />
